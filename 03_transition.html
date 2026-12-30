@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>transition</title>
+    <style>
+      div img {
+        width: 200px;
+        opacity: 0.5;
+        /* transition-property: width, opacity;
+        transition-duration: 0.5s, 1s;
+        transition-delay: 0.3s;
+        transition-timing-function: cubic-bezier(0.67, 0.11, 0.28, 1.44); */
+        /* transition: all 0.2s 0.3s cubic-bezier(0.67, 0.11, 0.28, 1.44); */
+        transition: 0.2s 0.3s cubic-bezier(0.67, 0.11, 0.28, 1.44); /* 이곳에만 적으면 순방향 & 역방향 모두 / 순방향을 따로 적으면 역방향 */
+      }
+
+      div:hover img {
+        width: 400px;
+        opacity: 1;
+        transition: 0.5s 0.3s cubic-bezier(0.67, 0.11, 0.28, 1.44); /* 순방향 */
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <img src="imgs/sample1.jpg" alt="" />
+    </div>
+  </body>
+</html>
