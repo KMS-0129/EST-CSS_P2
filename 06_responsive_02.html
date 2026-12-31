@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Responsive exercise1</title>
     <style>
+      body {
+        margin: 0;
+      }
       #wrapper {
         background: #ebebeb;
         width: 960px;
@@ -32,6 +35,26 @@
         height: 200px;
         float: right;
         color: #fff;
+      }
+
+      @media (max-width: 960px) {
+        #wrapper {
+          width: 100%;
+        }
+        aside {
+          width: calc(350 / 960 * 100%);
+        }
+        article {
+          width: calc(550 / 960 * 100%);
+        }
+      }
+
+      @media (max-width: 500px) {
+        aside,
+        article {
+          width: 100%;
+          float: none;
+        }
       }
     </style>
   </head>

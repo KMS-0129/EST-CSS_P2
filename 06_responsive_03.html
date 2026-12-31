@@ -39,7 +39,6 @@
       }
 
       header nav ul li {
-        float: left;
         list-style: none;
         margin-left: 20px;
       }
@@ -47,6 +46,25 @@
       header nav ul li a {
         text-decoration: none;
         line-height: 60px;
+      }
+
+      @media (max-width: 960px) {
+        .container {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 500px) {
+        header h1,
+        header nav {
+          float: none;
+          text-align: center;
+        }
+
+        header nav ul li {
+          display: inline-block;
+          vertical-align: top;
+        }
       }
     </style>
   </head>
